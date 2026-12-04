@@ -2,6 +2,15 @@
 
 Small, honest jobs to try [Burstdeck](https://github.com/maxim91136/burstdeck) with: each one uses every core of the server it runs on, keeps one line of progress for the panel and writes its result as JSON.
 
+## Start here (no setup needed)
+
+1. Click **Use this template → Create a new repository** at the top of this page. Pick a name, keep it **Public**.
+2. In your new repository, open `run.py` and change the part marked *YOUR WORK* (or keep it for a first test).
+3. In your Burstdeck panel, open **Recipes → Add your own script**, paste the link to your repository and save. The panel finds `run.py` by itself.
+4. Get the price, approve, and download `results/` when the run is done.
+
+## More examples
+
 | Folder | What it does | Install | Command |
 |---|---|---|---|
 | `pi/` | Estimates π with random points | nothing | `python3 run.py` |
