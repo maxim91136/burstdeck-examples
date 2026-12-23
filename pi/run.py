@@ -1,7 +1,8 @@
 """Estimate pi by throwing random points at a square, on every core of the server.
 
 Writes results/pi.json and keeps one line of progress in progress.txt (the panel shows it).
-No packages needed: plain Python 3. Same seed, same result: run it twice and compare.
+No packages needed: plain Python 3. Fixed seeds: the same POINTS on the same number of cores give the same result.
+Run it twice and compare.
 Set POINTS to change the amount of work (default: 20 million points per core).
 """
 import json
