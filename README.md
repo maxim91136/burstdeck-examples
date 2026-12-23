@@ -23,6 +23,19 @@ In your Burstdeck panel, open **Your jobs → New job** and pick one of the temp
 
 Every example writes into `results/` and `progress.txt` inside its folder. The panel's default result setting (*everything your script creates or changes*) picks both up.
 
+## Try them at home first
+
+Every example also runs on a normal computer. A small size takes a few seconds and shows the same files:
+
+```
+PIECE=100000 python3 run.py
+cd pi && POINTS=1000000 python3 run.py
+cd primes && LIMIT=10000000 python3 run.py
+cd matrix && SIZE=500 python3 run.py
+```
+
+Run each line from the top folder. `python3 -m unittest discover -s tests` does this for all of them and compares the results with known answers (`matrix` only where NumPy is installed).
+
 ## Make your own
 
 Any public Git repository works the same way:

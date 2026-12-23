@@ -13,12 +13,13 @@ import time
 from multiprocessing import Pool
 
 CORES = os.cpu_count() or 1
+PIECE = int(os.environ.get("PIECE", 10_000_000))  # numbers per piece; smaller for a quick try at home
 
 
 def work(part):
     """YOUR WORK: one piece of the job. Here: add up the squares of a range of numbers."""
-    start = part * 10_000_000
-    return sum(n * n for n in range(start, start + 10_000_000))
+    start = part * PIECE
+    return sum(n * n for n in range(start, start + PIECE))
 
 
 if __name__ == "__main__":
